@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="nl-BE">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bad En Sanitair BANYO | Sanitairwinkel in Maasmechelen</title>
+<meta name="description" content="Bad En Sanitair BANYO, sanitairwinkel aan de Kruindersweg in Maasmechelen. 4,8 op Google. Ook open op zondagmiddag.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ground:#F3F1ED;
+  --ink:#171615;
+  --muted:#5C5852;
+  --line:rgba(23,22,21,.12);
+  --accent:#B4472B;
+  --surface:#1F1D1B;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--ground);color:var(--ink);
+  font-family:"Hanken Grotesk",system-ui,sans-serif;
+  font-size:clamp(1rem,.96rem + .2vw,1.125rem);line-height:1.55;
+  text-wrap:pretty;padding-bottom:76px;
+}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:"Schibsted Grotesk",sans-serif;margin:0;text-wrap:balance;hyphens:manual}
+h1{font-size:clamp(2.5rem,1.2rem + 5.2vw,5.75rem);font-weight:600;line-height:.98;letter-spacing:-.035em}
+h2{font-size:clamp(2rem,1.3rem + 2.8vw,3.5rem);font-weight:500;line-height:1.02;letter-spacing:-.03em}
+h3{font-size:clamp(1.125rem,1.05rem + .35vw,1.375rem);font-weight:600;line-height:1.2;letter-spacing:-.015em}
+p{margin:0;max-width:60ch}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+section,footer{scroll-margin-top:68px}
+
+.wrap{width:100%;max-width:1200px;margin-inline:auto;padding-inline:20px}
+@media(min-width:700px){.wrap{padding-inline:40px}}
+
+/* buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:48px;padding:12px 24px;border-radius:2px;
+  font:600 1rem/1.2 "Hanken Grotesk",sans-serif;text-decoration:none;
+  border:1px solid transparent;
+  transition:transform .2s ease,background-color .2s ease,color .2s ease,border-color .2s ease;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#9E3D24}
+.btn-ghost{border-color:color-mix(in srgb,var(--ground) 45%,transparent);color:var(--ground)}
+.btn-ghost:hover{background:var(--ground);color:var(--ink)}
+.btn-line{border-color:var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--ground)}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:var(--ink);color:var(--ground);border-bottom:1px solid color-mix(in srgb,var(--ground) 12%,transparent)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:68px}
+.brand{display:flex;align-items:baseline;gap:10px;text-decoration:none}
+.brand b{font:600 1.375rem/1 "Schibsted Grotesk",sans-serif;letter-spacing:-.02em}
+.brand span{font-size:.875rem;color:color-mix(in srgb,var(--ground) 68%,var(--ink))}
+.nav{display:none;gap:32px}
+.nav a{position:relative;text-decoration:none;font-size:.9375rem;padding:12px 0;color:color-mix(in srgb,var(--ground) 82%,var(--ink));transition:color .2s ease}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+.nav a:hover{color:var(--ground)}
+.nav a:hover::after{transform:scaleX(1)}
+.head-call{min-height:44px;padding:10px 18px;font-size:.9375rem}
+@media(min-width:900px){.nav{display:flex}}
+
+/* hero */
+.hero{position:relative;min-height:70svh;display:flex;align-items:flex-end;color:var(--ground);background:var(--ink);isolation:isolate}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:18% 40%;z-index:-2}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(to top,rgba(23,22,21,.95) 0%,rgba(23,22,21,.84) 48%,rgba(23,22,21,.4) 78%,rgba(23,22,21,.12) 100%)}
+.hero .wrap{padding-block:64px 24px}
+.hero h1{max-width:12ch}
+.hero-sub{margin-top:20px;font-size:clamp(1.0625rem,1rem + .4vw,1.3125rem);color:color-mix(in srgb,var(--ground) 92%,var(--ink));max-width:42ch}
+.hero-actions{display:grid;gap:12px;margin-top:32px}
+.trust{display:flex;flex-direction:column;gap:4px;margin-top:24px;font-size:.9375rem;color:color-mix(in srgb,var(--ground) 84%,var(--ink))}
+.trust strong{color:var(--ground);font-weight:600}
+@media(min-width:600px){
+  .hero-actions{display:flex;flex-wrap:wrap}
+  .trust{flex-direction:row;flex-wrap:wrap;gap:8px 24px;margin-top:28px}
+  .trust span+span{padding-left:24px;border-left:1px solid color-mix(in srgb,var(--ground) 30%,transparent)}
+}
+@media(min-width:900px){
+  .hero{min-height:85vh}
+  .hero .wrap{padding-block:96px 72px}
+  .hero>img{object-position:40% 55%}
+  .hero::before{background:linear-gradient(to top,rgba(23,22,21,.9) 0%,rgba(23,22,21,.5) 42%,rgba(23,22,21,.06) 80%),
+             linear-gradient(to right,rgba(23,22,21,.55),rgba(23,22,21,0) 65%)}
+}
+
+/* reviews */
+.reviews{background:var(--surface);color:var(--ground);padding-block:80px 64px}
+.reviews-grid{display:grid;gap:40px;align-items:start}
+.score-num{font:600 clamp(4.5rem,3rem + 6vw,6rem)/.9 "Schibsted Grotesk",sans-serif;letter-spacing:-.04em;margin-top:32px}
+.stars{display:flex;gap:4px;margin-top:16px}
+.stars span{width:22px;height:22px;background:var(--ground);
+  clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+.stars span:last-child{background:linear-gradient(90deg,var(--ground) 80%,color-mix(in srgb,var(--ground) 22%,var(--surface)) 80%)}
+.score>p{margin-top:12px;color:color-mix(in srgb,var(--ground) 68%,var(--surface))}
+.score .g-link{display:inline-block;margin-top:8px;padding-block:10px;color:var(--ground);text-underline-offset:4px;transition:color .2s ease}
+.score .g-link:hover{color:color-mix(in srgb,var(--ground) 70%,var(--accent))}
+.mini{margin:24px 0 0;padding-top:20px;border-top:1px solid color-mix(in srgb,var(--ground) 14%,transparent)}
+.mini blockquote{margin:0;font:500 1.25rem/1.3 "Schibsted Grotesk",sans-serif;letter-spacing:-.015em}
+.mini figcaption{margin-top:6px;font-size:.9375rem;font-weight:600}
+.cards{display:grid;gap:16px}
+.card{
+  margin:0;padding:32px;background:color-mix(in srgb,var(--ground) 6%,var(--surface));
+  clip-path:polygon(0 0,calc(100% - 24px) 0,100% 24px,100% 100%,0 100%);
+  display:flex;flex-direction:column;justify-content:space-between;gap:24px;
+}
+.card blockquote{margin:0;font-size:1.0625rem;line-height:1.5}
+.card.lead blockquote{font:500 clamp(1.25rem,1.1rem + .7vw,1.625rem)/1.3 "Schibsted Grotesk",sans-serif;letter-spacing:-.015em}
+.card figcaption{font-size:.9375rem;color:color-mix(in srgb,var(--ground) 68%,var(--surface))}
+.card figcaption b{color:var(--ground);font-weight:600}
+@media(min-width:700px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.card.lead{grid-column:1/-1}}
+@media(min-width:1000px){.reviews{padding-block:112px 96px}.reviews-grid{grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:64px}}
+
+/* gallery */
+.gallery{padding-block:80px 64px}
+.gal-head{display:grid;gap:16px;margin-bottom:40px}
+.gal-head p{color:var(--muted)}
+.gal{display:grid;gap:12px}
+.gal figure{margin:0;overflow:hidden;aspect-ratio:4/3;background:var(--line);
+  clip-path:polygon(0 0,calc(100% - 28px) 0,100% 28px,100% 100%,0 100%)}
+.gal figure.tall{aspect-ratio:3/4}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.gal figure:hover img{transform:scale(1.03)}
+@media(min-width:800px){
+  .gal-head{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:end;gap:48px}
+  .gal{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:clamp(220px,21vw,290px);gap:16px}
+  .gal figure,.gal figure.tall{aspect-ratio:auto}
+  .g-wide{grid-column:span 2}
+  .g-tall{grid-column:3;grid-row:1/span 2}
+}
+@media(min-width:1000px){.gallery{padding-block:112px 96px}}
+
+/* aanbod */
+.aanbod{padding-block:64px 80px;border-top:1px solid var(--line)}
+.aanbod-grid{display:grid;gap:40px;grid-template-areas:"intro" "list" "photo"}
+.aanbod-intro{grid-area:intro}
+.aanbod-intro p{margin-top:20px;color:var(--muted)}
+.aanbod-intro .btn{margin-top:32px}
+.aanbod-photo{grid-area:photo;position:relative;margin:0;overflow:hidden;aspect-ratio:3/4;background:var(--line);
+  clip-path:polygon(0 0,calc(100% - 28px) 0,100% 28px,100% 100%,0 100%)}
+.aanbod-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;transition:transform .5s ease}
+.aanbod-photo:hover img{transform:scale(1.03)}
+.list{grid-area:list;list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
+.list li{display:grid;gap:6px;padding-block:24px;border-top:1px solid var(--line)}
+.list p{color:var(--muted)}
+@media(min-width:700px){.list li{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;align-items:baseline}}
+@media(min-width:1000px){
+  .aanbod{padding-block:96px 112px}
+  .aanbod-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-areas:"photo intro" "photo list";gap:48px 64px;align-items:start}
+  .aanbod-photo{aspect-ratio:auto;align-self:stretch;min-height:480px}
+}
+
+/* footer */
+.site-footer{background:var(--ink);color:var(--ground);padding-block:80px 32px}
+.foot-top{display:grid;gap:40px}
+.foot-top>div>p{margin-top:20px;color:color-mix(in srgb,var(--ground) 70%,var(--ink))}
+.foot-actions{display:grid;gap:12px;margin-top:32px}
+.foot-info{display:grid;gap:32px}
+.foot-info h3{font-size:1rem;margin-bottom:12px;color:color-mix(in srgb,var(--ground) 70%,var(--ink));font-weight:500;letter-spacing:0}
+.foot-info h3.next{margin-top:24px}
+.foot-info a{text-decoration:none;display:inline-block;padding-block:4px;transition:color .2s ease}
+.foot-info a:hover{color:color-mix(in srgb,var(--ground) 70%,var(--accent))}
+.hours{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 24px;font-variant-numeric:tabular-nums}
+.hours dt{color:color-mix(in srgb,var(--ground) 70%,var(--ink))}
+.hours dd{margin:0}
+.foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:64px;padding-top:24px;border-top:1px solid color-mix(in srgb,var(--ground) 14%,transparent);font-size:.875rem;color:color-mix(in srgb,var(--ground) 62%,var(--ink))}
+@media(min-width:600px){.foot-actions{display:flex;flex-wrap:wrap}.foot-info{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){.site-footer{padding-block:112px 40px}.foot-top{grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:64px}}
+
+/* mobile bar */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:10px 12px;background:var(--ink);border-top:1px solid color-mix(in srgb,var(--ground) 14%,transparent)}
+.mbar .btn{min-height:52px;padding-inline:12px}
+@media(min-width:900px){.mbar{display:none}body{padding-bottom:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body><div style="background:#fffbe6;color:#5c4400;font:12.5px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-align:center;padding:7px 12px;border-bottom:1px solid #f0e2a0;position:relative;z-index:9999">Voorbeeld van een nieuwe website voor Bad En Sanitair BANYO, gemaakt door Victor De Ruyver. Dit is nog niet hun officiële website.</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Bad En Sanitair BANYO, naar boven"><b>BANYO</b><span>Bad en sanitair</span></a>
+    <nav class="nav" aria-label="Hoofdmenu">
+      <a href="#reviews">Reviews</a>
+      <a href="#badkamers">Badkamers</a>
+      <a href="#winkel">Winkel</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-ghost head-call" href="tel:+32489997424">Bel ons</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <img src="img/3.jpg" width="1206" height="908" alt="Badkamer met vrijstaand wit bad, zwarte marmerwand en dubbele waskom op een wit blad boven een houten meubel" fetchpriority="high">
+    <div class="wrap">
+      <h1 id="hero-title">Bad en sanitair in Maasmechelen</h1>
+      <p class="hero-sub">Uw sanitaire toestellen bestellen, met hulp bij elke keuze.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="tel:+32489997424">Bel 0489 99 74 24</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Bad%20En%20Sanitair%20BANYO&amp;query_place_id=ChIJfVLrx8LFwEcRsuUx2Hgq6IA" target="_blank" rel="noopener">Plan uw bezoek</a>
+      </div>
+      <p class="trust"><span><strong>4,8 op Google</strong> uit 5 reviews</span><span>Kruindersweg 35, Maasmechelen</span></p>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews" aria-labelledby="rev-title">
+    <div class="wrap reviews-grid">
+      <div class="score">
+        <h2 id="rev-title">Klanten over BANYO</h2>
+        <div class="score-num">4,8</div>
+        <div class="stars" role="img" aria-label="4,8 op 5 sterren"><span></span><span></span><span></span><span></span><span></span></div>
+        <p>Gemiddeld op 5, uit 5 Google-reviews.</p>
+        <a class="g-link" href="https://www.google.com/maps/search/?api=1&amp;query=Bad%20En%20Sanitair%20BANYO&amp;query_place_id=ChIJfVLrx8LFwEcRsuUx2Hgq6IA" target="_blank" rel="noopener">Lees alle reviews op Google</a>
+        <figure class="mini">
+          <blockquote>“Top service”</blockquote>
+          <figcaption>Michal</figcaption>
+        </figure>
+      </div>
+      <div class="cards">
+        <figure class="card lead">
+          <blockquote>“Ze zijn behulpzaam en erg snel, en hun producten zijn van zeer hoge kwaliteit. Ik ben zeer tevreden. Dank u wel.”</blockquote>
+          <figcaption><b>Hatice</b>, 5 op 5</figcaption>
+        </figure>
+        <figure class="card">
+          <blockquote>“Onlangs een grootte bestelling gedaan, alles was in perfecte staat. TOP!!”</blockquote>
+          <figcaption><b>Silvan</b>, 5 op 5</figcaption>
+        </figure>
+        <figure class="card">
+          <blockquote>“Vriendelijke mensen en erg behulpzaam , een fijn bedrijf om uw sanitaire toestellen bij te bestellen…..”</blockquote>
+          <figcaption><b>Franz</b>, 4 op 5</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery" id="badkamers" aria-labelledby="gal-title">
+    <div class="wrap">
+      <div class="gal-head">
+        <h2 id="gal-title">Hout, steen en mat zwart</h2>
+        <p>Een greep uit de foto's van BANYO.</p>
+      </div>
+      <div class="gal">
+        <figure class="g-wide"><img src="img/7.jpg" width="1421" height="1066" loading="lazy" alt="Notenhouten wastafelmeubel met dubbele wastafel, twee kolomkasten en een verlichte spiegel"></figure>
+        <figure class="g-tall tall"><img src="img/2.jpg" width="800" height="1066" loading="lazy" alt="Houten badmeubel met twee opzetkommen, zwarte kranen en een ronde spiegel met warme ledverlichting"></figure>
+        <figure><img src="img/6.jpg" width="1421" height="1066" loading="lazy" alt="Grijs betegelde badkamer met hangtoilet en wit hoekbad met chromen kraan"></figure>
+        <figure><img src="img/1.jpg" width="886" height="886" loading="lazy" alt="Inloopdouche met glazen wand en zwarte regendouche tegen een witte marmerwand"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="aanbod" id="winkel" aria-labelledby="aanbod-title">
+    <div class="wrap aanbod-grid">
+      <div class="aanbod-intro">
+        <h2 id="aanbod-title">Waarom klanten bij BANYO bestellen</h2>
+        <p>Wat klanten in hun reviews vertellen, en wat u vooraf wilt weten.</p>
+        <a class="btn btn-line" href="tel:+32489997424">Bel met uw vraag</a>
+      </div>
+      <ul class="list">
+        <li><h3>Sanitaire toestellen bestellen</h3><p>Kies en bestel ze in de winkel aan de Kruindersweg.</p></li>
+        <li><h3>Hulp bij uw keuze</h3><p>Klanten noemen ons vriendelijk, behulpzaam en snel.</p></li>
+        <li><h3>Ook grote bestellingen</h3><p>Bij Silvan kwam alles in perfecte staat aan.</p></li>
+        <li><h3>Open op zondagmiddag</h3><p>Zondag van 15:00 tot 18:00. Op woensdag gesloten.</p></li>
+      </ul>
+      <figure class="aanbod-photo"><img src="img/8.jpg" width="800" height="1066" loading="lazy" alt="Notenhouten badmeubel met zwarte dubbele wastafel, hoge kolomkast, zwarte radiator en verlichte spiegel tegen grijze stenen tegels"></figure>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <h2>Kom kijken, of bel ons eerst</h2>
+        <p>Bad En Sanitair BANYO, Kruindersweg 35 in Maasmechelen. Op woensdag is de winkel dicht.</p>
+        <div class="foot-actions">
+          <a class="btn btn-primary" href="tel:+32489997424">Bel 0489 99 74 24</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Bad%20En%20Sanitair%20BANYO&amp;query_place_id=ChIJfVLrx8LFwEcRsuUx2Hgq6IA" target="_blank" rel="noopener">Plan uw route</a>
+        </div>
+      </div>
+      <div class="foot-info">
+        <div>
+          <h3>Adres</h3>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Bad%20En%20Sanitair%20BANYO&amp;query_place_id=ChIJfVLrx8LFwEcRsuUx2Hgq6IA" target="_blank" rel="noopener">Kruindersweg 35<br>3630 Maasmechelen</a>
+          <h3 class="next">Telefoon</h3>
+          <a href="tel:+32489997424">+32 489 99 74 24</a>
+        </div>
+        <div>
+          <h3>Openingsuren</h3>
+          <dl class="hours">
+            <dt>Maandag</dt><dd>10:00 tot 18:00</dd>
+            <dt>Dinsdag</dt><dd>10:00 tot 18:00</dd>
+            <dt>Woensdag</dt><dd>Gesloten</dd>
+            <dt>Donderdag</dt><dd>10:00 tot 18:00</dd>
+            <dt>Vrijdag</dt><dd>10:00 tot 18:00</dd>
+            <dt>Zaterdag</dt><dd>10:00 tot 18:00</dd>
+            <dt>Zondag</dt><dd>15:00 tot 18:00</dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Bad En Sanitair BANYO</span>
+      <span>Voorbeeldwebsite door Victor De Ruyver</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar" aria-label="Snel contact">
+  <a class="btn btn-primary" href="tel:+32489997424">Bel nu</a>
+  <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Bad%20En%20Sanitair%20BANYO&amp;query_place_id=ChIJfVLrx8LFwEcRsuUx2Hgq6IA" target="_blank" rel="noopener">Plan uw bezoek</a>
+</div>
+
+<div style="font:12.5px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-align:center;padding:8px 12px 90px;color:#888;background:transparent">Sfeerfoto's: <a href="https://pixabay.com" style="color:inherit">Pixabay</a></div></body>
+</html>
