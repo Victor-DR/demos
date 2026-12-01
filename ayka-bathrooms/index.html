@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="nl-BE">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ayka-bathrooms | Badkamerinstallateur in Maasmechelen</title>
+<meta name="description" content="ayka-bathrooms plaatst badkamers en sanitair in Maasmechelen. 5,0 op Google uit 21 reviews.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@600;700&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<style>
+:root{
+  --ground:#f3f1ed;
+  --ink:#171615;
+  --muted:#5a5651;
+  --line:rgba(23,22,21,.12);
+  --accent:#b4482a;
+  --surface:#1d1c1a;
+  --r-btn:6px;
+  --r-box:10px;
+  --pad-l:clamp(80px,9vw,128px);
+  --pad-m:clamp(64px,7vw,96px);
+  --pad-s:clamp(56px,5.5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{
+  background:var(--ground);color:var(--ink);
+  font-family:"IBM Plex Sans",sans-serif;font-size:1.0625rem;line-height:1.55;
+  -webkit-font-smoothing:antialiased;padding-bottom:76px;
+}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:"Schibsted Grotesk",sans-serif;font-weight:700;text-wrap:balance;hyphens:manual}
+p{text-wrap:pretty;max-width:60ch}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+.wrap{width:100%;max-width:1200px;margin-inline:auto;padding-inline:20px}
+@media(min-width:700px){.wrap{padding-inline:40px}}
+
+/* buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;min-height:48px;
+  padding:12px 22px;border-radius:var(--r-btn);font-weight:500;font-size:1rem;
+  border:1px solid transparent;
+  transition:transform .2s ease,background-color .2s ease,color .2s ease,border-color .2s ease;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:var(--ground)}
+.btn-primary:hover{background:#9c3c21}
+.btn-ghost{border-color:color-mix(in srgb,var(--ground) 55%,transparent);color:var(--ground)}
+.btn-ghost:hover{background:var(--ground);color:var(--ink)}
+.btn-dark{background:var(--ink);color:var(--ground)}
+.btn-dark:hover{background:var(--accent)}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:20;background:var(--ground);border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:24px}
+.logo{font-family:"Schibsted Grotesk",sans-serif;font-weight:700;font-size:1.25rem;letter-spacing:-.02em;padding-block:10px}
+.nav{display:none;gap:32px;font-size:.97rem}
+.nav a{background:linear-gradient(var(--ink),var(--ink)) 0 100%/0 1px no-repeat;padding-block:4px;transition:background-size .25s ease}
+.nav a:hover{background-size:100% 1px}
+.header-call{display:none;min-height:44px;padding:8px 16px}
+@media(min-width:900px){.nav{display:flex}.header-call{display:inline-flex}}
+
+/* hero */
+.hero{position:relative;min-height:70svh;display:flex;align-items:flex-end;color:var(--ground);background:var(--surface)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.hero::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(23,22,21,.92) 0%,rgba(23,22,21,.6) 45%,rgba(23,22,21,.2) 100%),
+             linear-gradient(to right,rgba(23,22,21,.6),rgba(23,22,21,0) 70%)}
+.hero .wrap{position:relative;z-index:1;padding-block:72px 48px}
+.hero h1{font-size:clamp(2.5rem,1.3rem + 4.8vw,5.75rem);line-height:.98;letter-spacing:-.035em;max-width:13ch}
+.hero p{margin-top:20px;font-size:clamp(1.0625rem,1rem + .3vw,1.25rem);color:color-mix(in srgb,var(--ground) 88%,transparent);max-width:44ch}
+.hero-actions{display:flex;flex-direction:column;gap:12px;margin-top:32px}
+.trust{display:flex;align-items:center;gap:10px;margin-top:28px;font-size:.95rem;color:color-mix(in srgb,var(--ground) 85%,transparent)}
+.stars{display:flex;gap:2px}
+.stars svg{width:16px;height:16px;fill:var(--accent)}
+@media(min-width:700px){
+  .hero{min-height:85svh}
+  .hero .wrap{padding-block:96px 72px}
+  .hero-actions{flex-direction:row}
+}
+
+/* reviews */
+.reviews{background:var(--surface);color:var(--ground);padding-block:var(--pad-m)}
+.reviews-head{display:grid;gap:24px;margin-bottom:48px}
+.reviews h2,.services h2,.approach h2,.work h2{font-size:clamp(2rem,1.4rem + 2.6vw,3.5rem);line-height:1.02;letter-spacing:-.03em}
+.reviews h2{max-width:16ch}
+.score{display:flex;align-items:baseline;gap:14px}
+.score strong{font-family:"Schibsted Grotesk",sans-serif;font-size:clamp(3.5rem,2.5rem + 4vw,6rem);line-height:.9;letter-spacing:-.04em}
+.score span{color:color-mix(in srgb,var(--ground) 72%,transparent)}
+.quotes{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+.card{border:1px solid color-mix(in srgb,var(--ground) 14%,transparent);border-radius:var(--r-box);padding:28px;display:flex;flex-direction:column;gap:20px}
+.card blockquote{font-size:1.0625rem;line-height:1.55}
+.card figcaption{margin-top:auto;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.card cite{font-style:normal;font-weight:500;color:var(--ground)}
+.card .src{font-size:.9rem;color:color-mix(in srgb,var(--ground) 65%,transparent)}
+.reviews-more{margin-top:32px}
+.reviews-more a{display:inline-flex;align-items:center;min-height:44px;color:var(--ground);background:linear-gradient(var(--ground),var(--ground)) 0 85%/100% 1px no-repeat;transition:background-size .25s ease,color .2s ease}
+.reviews-more a:hover{background-size:0 1px}
+@media(min-width:900px){
+  .reviews-head{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:end}
+  .score{justify-content:flex-end}
+  .quotes{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+
+/* services */
+.services{padding-block:var(--pad-l) var(--pad-m)}
+.services .wrap{display:grid;gap:48px;grid-template-columns:minmax(0,1fr)}
+.services .intro{margin-top:16px;color:var(--muted)}
+.svc-list{list-style:none;margin-top:40px;border-top:1px solid var(--line)}
+.svc-list li{padding-block:24px;border-bottom:1px solid var(--line);display:grid;gap:6px}
+.svc-list h3{font-size:1.375rem;line-height:1.2;letter-spacing:-.02em}
+.svc-list p{color:var(--muted)}
+.frame{overflow:hidden;border-radius:var(--r-box)}
+.frame img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.frame:hover img{transform:scale(1.03)}
+.services .frame{aspect-ratio:4/5}
+@media(min-width:900px){
+  .services .wrap{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:80px;align-items:center}
+  .svc-list li{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px;align-items:baseline}
+}
+
+/* approach */
+.approach{padding-block:var(--pad-s);border-top:1px solid var(--line)}
+.approach .wrap{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+.steps{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+.steps div{border-top:2px solid var(--ink);padding-top:16px}
+.steps h3{font-size:1.25rem;letter-spacing:-.02em;margin-bottom:6px}
+.steps p{color:var(--muted)}
+@media(min-width:900px){
+  .approach .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:80px}
+  .steps{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+
+/* work */
+.work{padding-block:var(--pad-m);background:color-mix(in srgb,var(--ink) 5%,var(--ground))}
+.work .wrap{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+.work-text p{margin-top:16px;color:var(--muted)}
+.work-text .btn{margin-top:32px}
+.work .frame{aspect-ratio:4/5}
+@media(min-width:900px){
+  .work .wrap{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:80px;align-items:center}
+  .work .frame{order:-1}
+}
+@media(max-width:699px){.work-text .btn{width:100%}}
+
+/* footer */
+.site-footer{background:var(--surface);color:var(--ground);padding-block:var(--pad-l) 40px}
+.foot-grid{display:grid;gap:48px;grid-template-columns:minmax(0,1fr)}
+.site-footer h2{font-size:clamp(2.25rem,1.4rem + 3.6vw,4.5rem);line-height:1;letter-spacing:-.035em;max-width:12ch}
+.foot-lead{margin-top:20px;color:color-mix(in srgb,var(--ground) 75%,transparent)}
+.foot-actions{display:flex;flex-direction:column;gap:12px;margin-top:32px}
+.contact-list{display:grid;gap:24px;align-content:start}
+.contact-list dt{font-size:.9rem;color:color-mix(in srgb,var(--ground) 65%,transparent);margin-bottom:4px}
+.contact-list dd{font-size:1.125rem}
+.contact-list a{background:linear-gradient(var(--ground),var(--ground)) 0 100%/0 1px no-repeat;transition:background-size .25s ease;padding-block:4px}
+.contact-list a:hover{background-size:100% 1px}
+.foot-bottom{margin-top:80px;padding-top:24px;border-top:1px solid color-mix(in srgb,var(--ground) 14%,transparent);display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;font-size:.9rem;color:color-mix(in srgb,var(--ground) 65%,transparent)}
+@media(min-width:700px){.foot-actions{flex-direction:row}}
+@media(min-width:900px){.foot-grid{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:80px}}
+
+/* mobile bar */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--surface);border-top:1px solid color-mix(in srgb,var(--ground) 14%,transparent)}
+.mbar .btn{width:100%}
+@media(min-width:900px){.mbar{display:none}body{padding-bottom:0}}
+@media(max-width:699px){.hero-actions .btn,.foot-actions .btn{width:100%}}
+</style>
+</head>
+<body><div style="background:#fffbe6;color:#5c4400;font:12.5px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-align:center;padding:7px 12px;border-bottom:1px solid #f0e2a0;position:relative;z-index:9999">Voorbeeld van een nieuwe website voor ayka-bathrooms, gemaakt door Victor De Ruyver. Dit is nog niet hun officiële website.</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="#top">ayka-bathrooms</a>
+    <nav class="nav" aria-label="Hoofdmenu">
+      <a href="#reviews">Reviews</a>
+      <a href="#diensten">Diensten</a>
+      <a href="#werk">Ons werk</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-dark header-call" href="tel:+32497830480">Bel ons</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img src="img/1.jpg" width="1024" height="724" alt="Witte badkamer met zwarte tegelwand, bad met glazen wand, zwarte regendouche en lang wastafelmeubel">
+    <div class="wrap">
+      <h1>Uw badkamer&shy;installateur in Maasmechelen</h1>
+      <p>Badkamers en sanitair, met Melih als vast aanspreekpunt.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="mailto:info@ayka-bathrooms.be?subject=Offerteaanvraag%20badkamer">Vraag een offerte aan</a>
+        <a class="btn btn-ghost" href="tel:+32497830480">Bel 0497 83 04 80</a>
+      </div>
+      <div class="trust">
+        <span class="stars" aria-hidden="true">
+          <svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg>
+        </span>
+        <span>5,0 op Google, uit 21 reviews</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews" aria-labelledby="rev-title">
+    <div class="wrap">
+      <div class="reviews-head">
+        <h2 id="rev-title">Wat klanten na de werken vertellen</h2>
+        <div class="score">
+          <strong>5,0</strong>
+          <span>gemiddeld op Google<br>uit 21 reviews</span>
+        </div>
+      </div>
+      <div class="quotes">
+        <figure class="card">
+          <span class="stars" role="img" aria-label="5 op 5 sterren"><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg></span>
+          <blockquote>"Wij zijn zeer tevreden over de sanitaire werken in onze nieuwbouw. Alles werd netjes en professioneel uitgevoerd. Wat we vooral enorm waarderen, is dat Melih altijd bereikbaar is en klaarstaat om mee te denken en te helpen bij eender welk probleem. Een echte aanrader!"</blockquote>
+          <figcaption><cite>Lisa</cite><span class="src">Google review</span></figcaption>
+        </figure>
+        <figure class="card">
+          <span class="stars" role="img" aria-label="5 op 5 sterren"><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg></span>
+          <blockquote>"Ze hebben niet alleen uitstekend werk geleverd, maar ook alles netjes opgeruimd, grondig gepoetst en mooi afgewerkt. Alles werd met veel zorg en professionaliteit gedaan. We zijn ontzettend tevreden met het mooie resultaat."</blockquote>
+          <figcaption><cite>Mehmet</cite><span class="src">Google review</span></figcaption>
+        </figure>
+        <figure class="card">
+          <span class="stars" role="img" aria-label="5 op 5 sterren"><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L10 14.9l-5.2 2.8 1-5.9L1.5 7.7l5.9-.8z"/></svg></span>
+          <blockquote>"Ook de communicatie verliep heel vlot. We werden goed op de hoogte gehouden en afspraken werden altijd nagekomen."</blockquote>
+          <figcaption><cite>Selin</cite><span class="src">Google review</span></figcaption>
+        </figure>
+      </div>
+      <p class="reviews-more"><a href="https://www.google.com/maps/search/?api=1&amp;query=ayka-bathrooms&amp;query_place_id=ChIJm4rBNyPFwEcRZAhSMBMExxY" target="_blank" rel="noopener">Lees alle 21 reviews op Google</a></p>
+    </div>
+  </section>
+
+  <section class="services" id="diensten" aria-labelledby="svc-title">
+    <div class="wrap">
+      <div>
+        <h2 id="svc-title">Wat we voor u doen</h2>
+        <p class="intro">Badkamers en sanitaire werken, netjes geplaatst en proper achtergelaten.</p>
+        <ul class="svc-list">
+          <li><h3>Nieuwe badkamers</h3><p>Uw badkamer geplaatst en mooi afgewerkt.</p></li>
+          <li><h3>Sanitair in nieuwbouw</h3><p>Alle sanitaire werken voor uw nieuwe woning.</p></li>
+          <li><h3>Hulp bij problemen</h3><p>Een vraag of probleem? Melih denkt met u mee.</p></li>
+        </ul>
+      </div>
+      <div class="frame">
+        <img src="img/4.jpg" width="500" height="740" loading="lazy" alt="Mat zwarte douchekolom met handdouche tegen zwarte marmerlook wand">
+      </div>
+    </div>
+  </section>
+
+  <section class="approach" aria-labelledby="app-title">
+    <div class="wrap">
+      <h2 id="app-title">Duidelijke afspraken, een propere werf</h2>
+      <div class="steps">
+        <div><h3>Eerst uitleg</h3><p>We overlopen alles samen voor er iets gebeurt.</p></div>
+        <div><h3>Afspraken nagekomen</h3><p>U weet wanneer we komen en wat we doen.</p></div>
+        <div><h3>Proper opgeleverd</h3><p>We ruimen op en poetsen voor we vertrekken.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="work" id="werk" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="work-text">
+        <h2 id="work-title">Ons werk</h2>
+        <p>Een afgewerkte badkamer: inloopdouche met zwarte kranen, een dubbel lavabomeubel in donker hout en een ronde verlichte spiegel.</p>
+        <a class="btn btn-dark" href="mailto:info@ayka-bathrooms.be?subject=Offerteaanvraag%20badkamer">Vraag een offerte aan</a>
+      </div>
+      <div class="frame"><img src="img/3.jpg" width="800" height="1066" loading="lazy" alt="Afgewerkte badkamer met inloopdouche, dubbel lavabomeubel in donker hout en ronde verlichte spiegel"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h2>Plan uw nieuwe badkamer</h2>
+        <p class="foot-lead">Bel of mail ons, dan bekijken we samen wat uw badkamer nodig heeft.</p>
+        <div class="foot-actions">
+          <a class="btn btn-primary" href="mailto:info@ayka-bathrooms.be?subject=Offerteaanvraag%20badkamer">Vraag een offerte aan</a>
+          <a class="btn btn-ghost" href="tel:+32497830480">Bel 0497 83 04 80</a>
+        </div>
+      </div>
+      <dl class="contact-list">
+        <div><dt>Bedrijf</dt><dd>ayka-bathrooms</dd></div>
+        <div><dt>Telefoon</dt><dd><a href="tel:+32497830480">+32 497 83 04 80</a></dd></div>
+        <div><dt>E-mail</dt><dd><a href="mailto:info@ayka-bathrooms.be">info@ayka-bathrooms.be</a></dd></div>
+        <div><dt>Adres</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=ayka-bathrooms&amp;query_place_id=ChIJm4rBNyPFwEcRZAhSMBMExxY" target="_blank" rel="noopener">Grafveldstraat 32, 3630 Maasmechelen</a></dd></div>
+      </dl>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 ayka-bathrooms</span>
+      <span>Voorbeeldwebsite door Victor De Ruyver</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-ghost" href="tel:+32497830480">Bel nu</a>
+  <a class="btn btn-primary" href="mailto:info@ayka-bathrooms.be?subject=Offerteaanvraag%20badkamer">Vraag een offerte aan</a>
+</div>
+
+<div style="font:12.5px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-align:center;padding:8px 12px 90px;color:#888;background:transparent">Sfeerfoto's: <a href="https://pixabay.com" style="color:inherit">Pixabay</a></div></body>
+</html>
